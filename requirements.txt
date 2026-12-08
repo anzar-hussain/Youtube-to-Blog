@@ -1,0 +1,6 @@
+crewai
+crewai-tools
+streamlit
+python-dotenv
+yt-dlp
+youtube-transcript-api
